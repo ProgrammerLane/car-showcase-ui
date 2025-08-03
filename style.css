@@ -1,0 +1,113 @@
+@font-face {
+			font-family: 'playfair-display';
+			src: url('Font.ttf');
+		}
+
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+
+		body {
+			padding: 35px;
+			background-color: #EEEEEE;
+			font-family: serif;
+		}
+
+		.icon-container {
+			display: flex;
+			gap: 15px;
+			align-items: center;
+			margin-bottom: 20px;
+		}
+
+		i {
+			cursor: pointer;
+			color: #626262;
+			font-size: 26px;
+			transition: color 0.3s ease;
+		}
+		i:hover {
+            color: #000;
+            transform: scale(1.2);
+        }
+        i {
+            transition: all 0.3s ease;
+        }
+
+		hr {
+			border: 1px solid #393E46;
+			margin: 15px 0;
+		}
+
+		.content-wrapper {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: space-between;
+			gap: 30px;
+			margin-top: 30px;
+		}
+
+		.box {
+			flex: 1 1 55%;
+			font-family: 'playfair-display', serif;
+			font-weight: lighter;
+			font-size: clamp(20px, 2vw, 32px);
+			color: #393E46;
+		}
+
+		.text-content {
+			flex: 1 1 40%;
+		}
+
+		p, .para {
+			font-size: 18px;
+			color: #222831;
+			line-height: 28px;
+			margin-bottom: 15px;
+		}
+
+		.para {
+			color: #4C585B;
+			line-height: 23px;
+		}
+
+		button {
+			border: 2px solid #393E46;
+			border-radius: 25px;
+			padding: 13px 50px;
+			background: transparent;
+			font-weight: bold;
+			color: #393E46;
+			font-size: 14px;
+			cursor: pointer;
+			margin-top: 20px;
+            text-transform: uppercase;
+		}
+
+		button:hover {
+			background-color: #393E46;
+			color: #fff;
+			transition: 0.5s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+		}
+
+		img {
+			width: 100%;
+			max-width: 100%;
+			margin-top: 50px;
+			height: auto;
+			display: block;
+		}
+
+		@media (max-width: 768px) {
+			.content-wrapper {
+			flex-direction: column;
+	}
+
+		button {
+			width: 100%;
+			padding: 13px 0;
+		}
+	}
